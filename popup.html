@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <title>Cyberbully Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header Section -->
+    <div class="header">
+      <div class="header-icon">🛡️</div>
+      <div class="header-content">
+        <h1>Cyberbully Detector</h1>
+        <p class="subtitle">Protecting your online experience</p>
+      </div>
+    </div>
+
+    <!-- Status Card -->
+    <div class="status-card" id="statusCard">
+      <div class="status-indicator">
+        <div class="status-dot" id="statusDot"></div>
+        <span class="status-text" id="statusText">Detection is OFF</span>
+      </div>
+      <label class="toggle-switch">
+        <input type="checkbox" id="toggleDetect" aria-label="Toggle detection">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <!-- Stats Section -->
+    <div class="stats-section" id="statsSection">
+      <div class="stat-card">
+        <div class="stat-icon">🚨</div>
+        <div class="stat-content">
+          <div class="stat-value" id="detectedCount">0</div>
+          <div class="stat-label">Detected Today</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Security Status -->
+    <div class="security-status" id="securityStatus">
+      <div class="security-icon">🔒</div>
+      <div class="security-text">
+        <span class="security-label">Security Status:</span>
+        <span class="security-value" id="securityValue">Protected</span>
+      </div>
+    </div>
+
+    <!-- Settings Section -->
+    <div class="settings-section">
+      <h3 class="section-title">Settings</h3>
+      <div class="setting-item">
+        <label class="setting-label">
+          <input type="checkbox" id="autoBlur" class="setting-checkbox">
+          <span>Auto-blur harmful content</span>
+        </label>
+      </div>
+      <div class="setting-item">
+        <label class="setting-label">
+          <input type="checkbox" id="showWarnings" class="setting-checkbox" checked>
+          <span>Show warning messages</span>
+        </label>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="footer-info">
+        <span class="version">v1.1</span>
+        <span class="separator">•</span>
+        <span class="status-indicator-text" id="tamperStatus">Secure</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

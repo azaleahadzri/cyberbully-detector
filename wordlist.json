@@ -1,0 +1,74 @@
+{
+  "insults": [
+    "stupid", "idiot", "dumb", "moron", "loser", "noob", "useless", "worthless", "fool", "clown", "joke",
+    "bodoh", "bangang", "bengong", "bebal", "gila", "sinting", "tak guna", "tak berguna", "sampah", 
+    "kepala otak", "otak udang", "lemah", "malas", "pemalas", "bodo", "gedik", "jakun", "buruk", 
+    "hodoh", "kematu", "kerek", "kipas", "menyusahkan", "menyemak", "nyanyuk", "paloi", "pembodoh",
+    "pengotor", "sial", "celaka", "bongok", "kentut", "keparat", "barua", "hina", "biadap", "kunyuk",
+    "dungu", "tongong", "baghal", "longlai", "bacul", "dayus", "pengecut", "naive", "ignorant"
+  ],
+  "threats": [
+    "kill", "die", "hurt", "punch", "slap", "beat", "attack", "destroy", "eliminate", "end you", "fight",
+    "bunuh", "mati", "mampus", "seksa", "belasah", "pukul", "tampar", "tibai", "bantai", "cantas",
+    "hapus", "habis", "lenyap", "baham", "belah", "cerca", "hentam", "humban", "jentik", "ketuk",
+    "lanyak", "lenyek", "lunyai", "patah", "robek", "tumbuk", "koyak", "bakar", "campak", "buang"
+  ],
+  "slurs": [
+    "fat", "ugly", "retard", "trash", "pig", "dog", "animal", "monkey", "donkey", "snake", "rat",
+    "gemuk", "gedempol", "lemak", "gempal", "buncit", "hodoh", "buruk", "jijik", "menjijikkan",
+    "babi", "anjing", "binatang", "monyet", "beruk", "kera", "bangkai", "tikus", "bongkak",
+    "sombong", "angkuh", "bongak", "perasan", "lanciao", "kimak", "puki", "pelacur", "sundal",
+    "jalang", "longlai", "pondan", "bapok", "sotong", "lembik", "banci"
+  ],
+  "sexual harassment": [
+    "kote", "pussy","beso", "nyut2", "nyut nyut", "sikit sikit", "nak nyut", "nak beso", "tek", "tetek",
+    "konek", "lancap", "jolok", "ramas", "pegang", "sentuh", "kacau", "rogol", "jamah",
+    "lucah", "porno", "bogel", "telanjang", "seksi", "ghairah", "nafsu", "syahwat",
+    "main main", "main dengan", "tunggang", "naik atas", "bawah", "hisap", "jilat",
+    "sedap", "nikmat", "shiok", "syok", "puas", "gatal", "miang", "horny", "terangsang",
+    "basah", "keras", "lembut", "panjang", "besar", "kecil", "masuk", "keluar"
+  ],
+  "passive aggressive": [
+    "you did it wrong", "you think you are", "you resort to", "but you", "good cause but",
+    "many enable you", "you are naive", "you are ignorant", "because you think",
+    "i'm just saying", "just saying", "no offense but", "with all due respect",
+    "if you say so", "whatever makes you", "you do you", "suit yourself",
+    "i'm sorry you feel", "don't take this wrong", "not to be rude but",
+    "i'm just trying to help", "you should know better", "you should have known",
+    "clearly you don't understand", "obviously you don't get it",
+    "i thought you knew", "everyone knows that", "as you should know",
+    "you might want to", "you probably should", "you could have",
+    "interesting choice", "if that's what you think", "if that's what you believe",
+    "tak faham ke apa", "macam tau sangat", "pandai sangat", "bijak sangat",
+    "cuba je dulu", "suka hati la", "nak buat macam mana", "memang la pandai",
+    "you advocate", "but you resort", "you think you are right"
+  ],
+  "sarcasms": [
+    "oh really", "how nice", "good for you", "whatever", "as if", "sure sure", "yeah right",
+    "nice try", "good luck with that", "brilliant job", "genius move", "must be nice",
+    "congratulations", "way to go", "smart move", "thank you so much", "you don't say",
+    "shocking", "surprise surprise", "who would have thought", "imagine that"
+  ],
+  "sarcasm": [
+    "konon konon", "ya lah tu", "hebat sangat", "bijak sungguh", "pandai pandai", "wah bagusnya",
+    "bestnya", "terer", "power la", "mantap", "tak sangka", "tak kan la", "macam bagus je",
+    "pandai pandai la", "ye ke", "oh ye ke", "tahniah", "syabas", "boleh tahan",
+    "tengok je la dulu", "buat tak tau je", "tak kisah", "suka hati", "ke mana tumpahnya kuah",
+    "kau dik", "awak dik", "adik", "sayang", "yang mulia", "tuan", "puan", "encik", "cik",
+    "boss", "terer", "pro", "pakar", "master", "suhu", "raja", "yang bijak",
+    "tak faham ke", "tak paham ke", "susah sangat ke", "senang je", "mudah je", "simple je",
+    "basic je", "asas je", "kecik je", "sikit je", "senang cakap", "mudah cakap",
+    "tak payah la", "tak perlu la", "tak usah la", "jangan susah",
+    "terserah", "suka hati", "apa apa la", "whatever la", "tak kisah la", "buat la",
+    "cuba la", "cuba je", "try la", "try je", "go ahead", "buat je", "up to you la",
+    "macam tau", "macam pro", "macam hebat", "macam pandai", "macam bagus", "macam best",
+    "macam power", "macam terer", "macam master", "macam boss", "macam raja",
+    "safe place", "memalukan", "tengok pun boleh", "sendiri buka peluang", "tak kena",
+    "mmg sengaja", "menyampah", "buang jela", "pulak", "konon", "kononnya",
+    "rupanya", "agaknya", "nampaknya", "kiranya", "rasanya", "macam tu la",
+    "positive je", "think positive", "positive thinking", "good vibes", "vibes je",
+    "chill je", "relax je", "santai je", "cool je", "take it easy",
+    "tak apa la", "takpe la", "nevermind la", "forget it la", "lupakan je",
+    "biar la", "biar je", "kecik hati", "terasa", "sensitive", "merajuk"
+  ]
+}

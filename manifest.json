@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Cyberbullying Detector",
+  "version": "1.1",
+  "description": "Detects cyberbullying tweets in real time using rule-based categories.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["wordlist.json"],
+      "matches": ["https://twitter.com/*", "https://x.com/*"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
